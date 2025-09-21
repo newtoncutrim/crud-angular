@@ -1,0 +1,71 @@
+<tui-root>
+  <!-- content of your app -->
+  <nav class="navbar navbar-expand-lg bg-primary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Cadastro de Clientes</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link d-flex justify-content-end"
+              routerLink="/cadastro"
+              >Cadastro</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link d-flex justify-content-end"
+              routerLink="/consulta"
+              >Consulta</a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- <header class="toolbar">
+    <div class="logo">📊 Meu App</div>
+    <nav class="menu">
+      <a tuiButtonsize="m" appearance="flat" routerLink="/cadastro">
+        Cadastro
+      </a>
+
+    </nav>
+  </header> -->
+
+  <main class="content">
+    <router-outlet></router-outlet>
+  </main>
+  <!--
+     If you need, you can add something between Taiga portal layers:
+    -->
+  <ng-container ngProjectAs="tuiOverContent">
+    <!-- Content over app content -->
+  </ng-container>
+  <ng-container ngProjectAs="tuiOverDialogs">
+    <!-- Content over dialogs -->
+  </ng-container>
+  <ng-container ngProjectAs="tuiOverAlerts">
+    <!-- Content over alerts -->
+  </ng-container>
+  <ng-container ngProjectAs="tuiOverDropdowns">
+    <!-- Content over dropdowns -->
+  </ng-container>
+  <ng-container ngProjectAs="tuiOverHints">
+    <!-- Content over hints -->
+  </ng-container>
+</tui-root>
